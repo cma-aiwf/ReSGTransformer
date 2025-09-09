@@ -1,0 +1,31 @@
+Precipitation Statistical Analysis Report (> 0.1)
+==================================================
+Generated Time: 2025-08-13 10:48:12
+
+Basic Statistics (Precipitation > 0.1):
+----------------------------------------
+Total Pixels: 20,480
+Pixels > 0.1: 17,726 (86.55%)
+Mean: 1.720629
+Median: 0.626436
+Standard Deviation: 2.357812
+Minimum: 0.100014
+Maximum: 9.998433
+
+Percentiles (Precipitation > 0.1):
+----------------------------------------
+25%: 0.257273
+50%: 0.626436
+75%: 2.172484
+90%: 5.607580
+95%: 7.768938
+99%: 9.590606
+
+Threshold Analysis (Relative to > 0.1 pixels):
+----------------------------------------
+Precipitation>0.2: 80.1140%
+Precipitation>0.5: 54.3947%
+Precipitation>1.0: 37.4478%
+Precipitation>2.0: 26.8758%
+Precipitation>5.0: 11.4803%
+Precipitation>10.0: 0.0000%
